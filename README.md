@@ -1,9 +1,9 @@
-# SnapVault — Official Website & GitHub Pages
+# SnapVault — Official Website
 
-This repository powers the official website and documentation for **SnapVault**, hosted via **GitHub Pages** using the **Jekyll** engine at:
-👉 **[https://builtbyjeet.github.io](https://builtbyjeet.github.io)**
+This repository powers the official website and legal pages for **SnapVault**, built with **Jekyll** and available at:
+👉 **[https://aarvikalabs.com](https://aarvikalabs.com)**
 
-> **Note on Licensing:** This repository contains the source code for the public website. The **SnapVault Android mobile application** itself is proprietary software developed by **BuiltByJeet** (an independent solo app studio). All rights reserved.
+> **Note on Licensing:** This repository contains the source code for the public website. The **SnapVault Android mobile application** itself is proprietary software developed by **Aarvika Labs**. All rights reserved.
 
 ---
 
