@@ -389,7 +389,7 @@ description: Privacy-first Android app that transforms your messy screenshot gal
       <!-- Interactive Search Widget -->
       <div class="deep-dive-visual">
         <div class="search-demo-box">
-          <div style="margin-bottom: 0.75rem; font-size: 0.85rem; color: #a5b4fc; font-weight: 600; display: flex; align-items: center; justify-content: space-between;">
+          <div class="search-demo-header">
             <span>Interactive Demo: Test SnapVault Search</span>
             <span style="font-size: 0.75rem; color: var(--accent-emerald);">● On-Device Ready</span>
           </div>
@@ -610,8 +610,8 @@ description: Privacy-first Android app that transforms your messy screenshot gal
       </div>
 
       <div class="deep-dive-visual">
-        <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 2rem;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
+        <div class="expense-summary-card">
+          <div class="expense-summary-header">
             <div>
               <span style="font-size: 0.8rem; color: var(--text-dim); text-transform: uppercase; font-weight: 700;">Expense Summary</span>
               <h4 style="font-size: 1.5rem; color: #fff; margin-top: 0.25rem;">November 2026</h4>
@@ -621,27 +621,27 @@ description: Privacy-first Android app that transforms your messy screenshot gal
             </span>
           </div>
 
-          <div style="display: flex; flex-direction: column; gap: 0.85rem; margin-bottom: 1.5rem;">
-            <div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--text-muted);">
+          <div class="expense-summary-rows">
+            <div class="expense-summary-row">
               <span>💳 UPI Transactions (24)</span>
-              <strong style="color: #fff;">₹ 14,200.00</strong>
+              <strong>₹ 14,200.00</strong>
             </div>
-            <div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--text-muted);">
+            <div class="expense-summary-row">
               <span>🛍️ E-Commerce & Grocery (12)</span>
-              <strong style="color: #fff;">₹ 8,450.00</strong>
+              <strong>₹ 8,450.00</strong>
             </div>
-            <div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--text-muted);">
+            <div class="expense-summary-row">
               <span>✈️ Travel Bookings (2)</span>
-              <strong style="color: #fff;">₹ 2,200.00</strong>
+              <strong>₹ 2,200.00</strong>
             </div>
           </div>
 
-          <div style="display: flex; gap: 0.75rem;">
-            <button class="btn btn-sm btn-primary" style="flex: 1;" onclick="alert('Export PDF triggered in SnapVault!')">
+          <div class="expense-summary-actions">
+            <button class="btn btn-sm btn-primary" onclick="alert('Export PDF triggered in SnapVault!')">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
               Export PDF
             </button>
-            <button class="btn btn-sm btn-secondary" style="flex: 1;" onclick="alert('Export CSV triggered in SnapVault!')">
+            <button class="btn btn-sm btn-secondary" onclick="alert('Export CSV triggered in SnapVault!')">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="8 17 12 21 16 17"/><line x1="12" y1="12" x2="12" y2="21"/><path d="M20.88 18.09A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.29"/></svg>
               Export CSV
             </button>
